@@ -5,7 +5,6 @@ CCTV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227067/index.m3u8
 CCTV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
 CCTV4,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226191/index.m3u8
 CCTV5,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227070/index.m3u8
-CCTV5,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 CCTV5,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226395/index.m3u8
 CCTV5+,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227110/index.m3u8
 CCTV5+,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225761/index.m3u8
@@ -23,9 +22,13 @@ CCTV14,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226193/index.m3u8
 CCTV15,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225785/index.m3u8
 CCTV16,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226921/index.m3u8
 CCTV17,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226198/index.m3u8
-CCTV16-4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
-CCTV4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226012/index.m3u8
 CCTV4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227140/index.m3u8
+北京卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227112/index.m3u8
+天津卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226380/index.m3u8
+辽宁卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
+江西卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
+重庆卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226012/index.m3u8
+贵州卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 CCTV世界地理,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226947/index.m3u8
 CCTV风云剧场,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226950/index.m3u8
 CCTV风云音乐,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226953/index.m3u8
@@ -61,7 +64,6 @@ CHC动作电影,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/in
 陕西西部电影,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227091/index.m3u8
 农林卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226229/index.m3u8
 北京卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225796/index.m3u8
-北京卫视4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227112/index.m3u8
 天津卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226204/index.m3u8
 山西卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227187/index.m3u8
 内蒙古卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227182/index.m3u8
@@ -116,7 +118,6 @@ CCTV13,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225774/index.m3u8
 CCTV14,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225784/index.m3u8
 CCTV17,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226208/index.m3u8
 CETV2,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225756/index.m3u8
-CETV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 凤凰中文,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226547/index.m3u8
 凤凰资讯,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
 北京卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225790/index.m3u8
@@ -177,7 +178,6 @@ CETV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 西安蓝田,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227011/index.m3u8
 西安周至,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226988/index.m3u8
 铜川综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226379/index.m3u8
-铜川公共,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226380/index.m3u8
 铜川宜君,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226974/index.m3u8
 铜川耀州,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226977/index.m3u8
 宝鸡新闻综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226383/index.m3u8
@@ -302,7 +302,6 @@ CCTV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002925/index
 CCTV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001598/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV4,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001290/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV5,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002935/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-CCTV5,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001274/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV5,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV5+,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002945/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV5+,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001008/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -320,9 +319,13 @@ CCTV14,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001292/inde
 CCTV15,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV16,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV17,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001295/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-CCTV16-4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001021/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-CCTV4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001276/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+北京卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001022/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+天津卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001770/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+辽宁卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+江西卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+重庆卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001276/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+贵州卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001274/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV女性时尚,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002475/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV世界地理,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002485/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV怀旧剧场,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002495/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -359,7 +362,6 @@ CHC家庭影院,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch0000009099000000
 陕西西部电影,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001011/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 农林卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001312/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 北京卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001025/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-北京卫视4K,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001022/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 天津卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001343/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 山西卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001283/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 内蒙古卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001287/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -412,7 +414,6 @@ CCTV13,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001014/inde
 CCTV14,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001019/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV17,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001301/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CETV2,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001064/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 凤凰中文,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 凤凰资讯,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002187/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 北京卫视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001034/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -475,7 +476,6 @@ CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index
 西安蓝田,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002665/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安周至,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002576/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 铜川综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001735/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-铜川公共,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001770/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 铜川宜君,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002625/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 铜川耀州,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002635/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 宝鸡新闻综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001829/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -1333,7 +1333,6 @@ CCTV2,http://39.134.24.24/PLTV/88888888/224/3221232139/index.m3u8
 CCTV3,http://39.134.24.24/PLTV/88888888/224/3221226023/index.m3u8
 CCTV3,http://39.134.24.24/PLTV/88888888/224/3221232626/index.m3u8
 CCTV4,http://39.134.24.24/PLTV/88888888/224/3221232137/index.m3u8
-CCTV5,http://39.134.24.24/PLTV/88888888/224/3221225809/index.m3u8
 CCTV5,http://39.134.24.24/PLTV/88888888/224/3221226025/index.m3u8
 CCTV5,http://39.134.24.24/PLTV/88888888/224/3221232615/index.m3u8
 CCTV5+,http://39.134.24.24/PLTV/88888888/224/3221225641/index.m3u8
@@ -1353,9 +1352,13 @@ CCTV14,http://39.134.24.24/PLTV/88888888/224/3221225857/index.m3u8
 CCTV15,http://39.134.24.24/PLTV/88888888/224/3221225636/index.m3u8
 CCTV16,http://39.134.24.24/PLTV/88888888/224/3221232508/index.m3u8
 CCTV17,http://39.134.24.24/PLTV/88888888/224/3221225859/index.m3u8
-CCTV16-4K,http://39.134.24.24/PLTV/88888888/224/3221225811/index.m3u8
-CCTV4K,http://39.134.24.24/PLTV/88888888/224/3221225813/index.m3u8
 CCTV4K,http://39.134.24.24/PLTV/88888888/224/3221232639/index.m3u8
+北京卫视4K,http://39.134.24.24/PLTV/88888888/224/3221232648/index.m3u8
+天津卫视4K,http://39.134.24.24/PLTV/88888888/224/3221225977/index.m3u8
+辽宁卫视4K,http://39.134.24.24/PLTV/88888888/224/3221225811/index.m3u8
+江西卫视4K,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
+重庆卫视4K,http://39.134.24.24/PLTV/88888888/224/3221225813/index.m3u8
+贵州卫视4K,http://39.134.24.24/PLTV/88888888/224/3221225809/index.m3u8
 陕西卫视,http://39.134.24.24/PLTV/88888888/224/3221229106/index.m3u8
 陕西卫视,http://39.134.24.24/PLTV/88888888/224/3221232619/index.m3u8
 陕西卫视,http://39.134.24.24/PLTV/88888888/224/3221232658/index.m3u8
@@ -1374,7 +1377,6 @@ CCTV4K,http://39.134.24.24/PLTV/88888888/224/3221232639/index.m3u8
 陕西西部电影,http://39.134.24.24/PLTV/88888888/224/3221232646/index.m3u8
 农林卫视,http://39.134.24.24/PLTV/88888888/224/3221225877/index.m3u8
 北京卫视,http://39.134.24.24/PLTV/88888888/224/3221225724/index.m3u8
-北京卫视4K,http://39.134.24.24/PLTV/88888888/224/3221232648/index.m3u8
 天津卫视,http://39.134.24.24/PLTV/88888888/224/3221232125/index.m3u8
 山西卫视,http://39.134.24.24/PLTV/88888888/224/3221232686/index.m3u8
 内蒙古卫视,http://39.134.24.24/PLTV/88888888/224/3221232690/index.m3u8
@@ -1444,7 +1446,6 @@ CCTV14,http://39.134.24.24/PLTV/88888888/224/3221225658/index.m3u8
 CCTV17,http://39.134.24.24/PLTV/88888888/224/3221232147/index.m3u8
 CETV1,http://39.134.24.24/PLTV/88888888/224/3221225706/index.m3u8
 CETV2,http://39.134.24.24/PLTV/88888888/224/3221225710/index.m3u8
-CETV3,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
 北京卫视,http://39.134.24.24/PLTV/88888888/224/3221225646/index.m3u8
 天津卫视,http://39.134.24.24/PLTV/88888888/224/3221225670/index.m3u8
 河北卫视,http://39.134.24.24/PLTV/88888888/224/3221225744/index.m3u8
@@ -1511,7 +1512,6 @@ CETV3,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
 西安临潼,http://39.134.24.24/PLTV/88888888/224/3221232581/index.m3u8
 西安阎良,http://39.134.24.24/PLTV/88888888/224/3221232592/index.m3u8
 铜川综合,http://39.134.24.24/PLTV/88888888/224/3221232265/index.m3u8
-铜川公共,http://39.134.24.24/PLTV/88888888/224/3221225977/index.m3u8
 铜川耀州,http://39.134.24.24/PLTV/88888888/224/3221232541/index.m3u8
 铜川宜君,http://39.134.24.24/PLTV/88888888/224/3221232552/index.m3u8
 宝鸡综合,http://39.134.24.24/PLTV/88888888/224/3221232261/index.m3u8
