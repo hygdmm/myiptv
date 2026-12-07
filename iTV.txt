@@ -711,6 +711,10 @@ CCTV16-4K,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000320016
 黑莓动画,http://zteres.sn.chinamobile.com:6060/000000001000/6497762188035533951/index.m3u8?channel-id=ystenlive&Contentid=6497762188035533951&livemode=1&stbId=10
 黑莓电影,http://zteres.sn.chinamobile.com:6060/000000001000/1000000004000019624/index.m3u8?channel-id=ystenlive&Contentid=1000000004000019624&livemode=1&stbId=10
 黑莓电影,http://zteres.sn.chinamobile.com:6060/000000001000/8785669936177902664/index.m3u8?channel-id=ystenlive&Contentid=8785669936177902664&livemode=1&stbId=10
+知否知否,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000290024/index.m3u8?channel-id=ystenlive&Contentid=1000000006000290024&livemode=1&stbId=10
+欢乐棋牌,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000290025/index.m3u8?channel-id=ystenlive&Contentid=1000000006000290025&livemode=1&stbId=10
+掌上财金,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000320014/index.m3u8?channel-id=ystenlive&Contentid=1000000006000320014&livemode=1&stbId=10
+经典再现,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000350114/index.m3u8?channel-id=ystenlive&Contentid=1000000006000350114&livemode=1&stbId=10
 NewTV东北热剧,http://zteres.sn.chinamobile.com:6060/000000001000/1000000005000266013/index.m3u8?channel-id=ystenlive&Contentid=1000000005000266013&livemode=1&stbId=10
 NewTV中国功夫,http://zteres.sn.chinamobile.com:6060/000000001000/5897056882324761054/index.m3u8?channel-id=ystenlive&Contentid=5897056882324761054&livemode=1&stbId=10
 NewTV军事评论,http://zteres.sn.chinamobile.com:6060/000000001000/5822616274253344775/index.m3u8?channel-id=ystenlive&Contentid=5822616274253344775&livemode=1&stbId=10
@@ -754,8 +758,6 @@ NewTV金牌综艺,http://zteres.sn.chinamobile.com:6060/000000001000/63997256746
 NewTV魅力潇湘,http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000006197/index.m3u8?channel-id=ystenlive&Contentid=1000000001000006197&livemode=1&stbId=10
 NewTV魅力潇湘,http://zteres.sn.chinamobile.com:6060/000000001000/1000000005000266014/index.m3u8?channel-id=ystenlive&Contentid=1000000005000266014&livemode=1&stbId=10
 NewTV武搏世界,http://zteres.sn.chinamobile.com:6060/000000001000/bokesen/index.m3u8?channel-id=ystenlive&Contentid=bokesen&livemode=1&stbId=10
-掌上财金,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000320014/index.m3u8?channel-id=ystenlive&Contentid=1000000006000320014&livemode=1&stbId=10
-经典再现,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000350114/index.m3u8?channel-id=ystenlive&Contentid=1000000006000350114&livemode=1&stbId=10
 咪咕视频易视腾1,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000270001/index.m3u8?channel-id=ystenlive&Contentid=1000000006000270001&livemode=1&stbId=10
 咪咕视频易视腾2,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000270002/index.m3u8?channel-id=ystenlive&Contentid=1000000006000270002&livemode=1&stbId=10
 咪咕视频易视腾3,http://zteres.sn.chinamobile.com:6060/000000001000/1000000006000270003/index.m3u8?channel-id=ystenlive&Contentid=1000000006000270003&livemode=1&stbId=10
@@ -1167,8 +1169,8 @@ CETV4,http://zteres.sn.chinamobile.com:6060/000000001000/6000000005000042312/ind
 生活时尚,http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000006/index.m3u8?channel-id=hnbblive&Contentid=2000000002000000006&livemode=1&stbId=10
 都市剧场,http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000015/index.m3u8?channel-id=hnbblive&Contentid=2000000002000000015&livemode=1&stbId=10
 金色学堂,http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000061/index.m3u8?channel-id=hnbblive&Contentid=2000000002000000061&livemode=1&stbId=10
-黑莓动画,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000002/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000002&livemode=1&stbId=10
 黑莓电影,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000001/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000001&livemode=1&stbId=10
+黑莓动画,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000002/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000002&livemode=1&stbId=10
 NewTV东北热剧,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000051/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000051&livemode=1&stbId=10
 NewTV军事评论,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000022/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000022&livemode=1&stbId=10
 NewTV军旅剧场,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000014/index.m3u8?channel-id=hnbblive&Contentid=2000000003000000014&livemode=1&stbId=10
