@@ -161,7 +161,7 @@ CETV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 中央新影老故事,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226236/index.m3u8
 中央新影老故事,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227118/index.m3u8
 中央新影中学生,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227132/index.m3u8
-书画,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227129/index.m3u8
+书画频道,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227129/index.m3u8
 快乐购,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226353/index.m3u8
 优购物,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227115/index.m3u8
 西安新闻综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226366/index.m3u8
@@ -180,7 +180,7 @@ CETV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 铜川公共,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226380/index.m3u8
 铜川宜君,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226974/index.m3u8
 铜川耀州,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226977/index.m3u8
-宝鸡新闻综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226383/index.m3u8
+宝鸡综合频道,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226383/index.m3u8
 宝鸡千阳,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226945/index.m3u8
 宝鸡岐山,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226982/index.m3u8
 宝鸡扶风,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227005/index.m3u8
@@ -215,7 +215,7 @@ CETV3,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226226/index.m3u8
 渭南白水,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227051/index.m3u8
 渭南合阳,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227053/index.m3u8
 渭南韩城,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227107/index.m3u8
-延安新闻综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226374/index.m3u8
+延安综合,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226374/index.m3u8
 延安公共,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226375/index.m3u8
 延安吴起,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226967/index.m3u8
 延安志丹,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226989/index.m3u8
@@ -382,7 +382,7 @@ CCTV风云音乐,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch000000909900000
 CCTV央视文化精品,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002535/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV电视指南,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002545/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV卫生健康,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001053/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-CHC动作电影,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002055/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+CHC动作电影,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002055/index.m3u8?virtualDomain=yinhe.live_hls.zte.co
 CHC影迷电影,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CHC家庭影院,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002085/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 信号测试1,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001579/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -458,14 +458,14 @@ CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index
 嘉佳卡通,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001310/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 中央新影老故事,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001315/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 中央新影老故事,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001043/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-书画,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001044/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+书画频道,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001044/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 中央新影中学生,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990100001054/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 快乐购,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001590/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 优购物,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002345/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安新闻综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001720/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安都市频道,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001595/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安戏剧影视,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001769/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-西安丝路,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001779/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+西安丝路频道,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001779/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安教育,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001789/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安阎良,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002789/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 西安临潼,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002790/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -478,7 +478,7 @@ CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index
 铜川公共,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001770/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 铜川宜君,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002625/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 铜川耀州,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002635/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-宝鸡新闻综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001829/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+宝鸡综合频道,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001829/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 宝鸡千阳,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002425/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 宝鸡扶风,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002563/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 宝鸡岐山,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002564/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -513,7 +513,7 @@ CETV3,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001309/index
 渭南白水,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002825/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 渭南潼关,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002835/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 渭南韩城,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002884/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-延安新闻综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001819/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+延安综合,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001819/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 延安公共,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000001733/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 延安吴起,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002556/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 延安洛川,http://zteres.sn.chinamobile.com:6060/yinhe/2/ch00000090990000002557/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -1464,7 +1464,7 @@ CETV3,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
 安多卫视,http://39.134.24.24/PLTV/88888888/224/3221225875/index.m3u8
 新疆卫视,http://39.134.24.24/PLTV/88888888/224/3221225790/index.m3u8
 兵团卫视,http://39.134.24.24/PLTV/88888888/224/3221225869/index.m3u8
-凤凰卫视,http://39.134.24.24/PLTV/88888888/224/3221232440/index.m3u8
+凤凰中文,http://39.134.24.24/PLTV/88888888/224/3221232440/index.m3u8
 凤凰资讯,http://39.134.24.24/PLTV/88888888/224/3221232445/index.m3u8
 嘉佳卡通,http://39.134.24.24/PLTV/88888888/224/3221232157/index.m3u8
 金鹰卡通,http://39.134.24.24/PLTV/88888888/224/3221225750/index.m3u8
@@ -1495,7 +1495,7 @@ CETV3,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
 铜川公共,http://39.134.24.24/PLTV/88888888/224/3221225977/index.m3u8
 铜川耀州,http://39.134.24.24/PLTV/88888888/224/3221232541/index.m3u8
 铜川宜君,http://39.134.24.24/PLTV/88888888/224/3221232552/index.m3u8
-宝鸡综合,http://39.134.24.24/PLTV/88888888/224/3221232261/index.m3u8
+宝鸡综合频道,http://39.134.24.24/PLTV/88888888/224/3221232261/index.m3u8
 宝鸡千阳,http://39.134.24.24/PLTV/88888888/224/3221232512/index.m3u8
 宝鸡岐山,http://39.134.24.24/PLTV/88888888/224/3221232539/index.m3u8
 宝鸡扶风,http://39.134.24.24/PLTV/88888888/224/3221232550/index.m3u8
@@ -1543,7 +1543,7 @@ CETV3,http://39.134.24.24/PLTV/88888888/224/3221232155/index.m3u8
 延安宜川,http://39.134.24.24/PLTV/88888888/224/3221232586/index.m3u8
 延安子长,http://39.134.24.24/PLTV/88888888/224/3221232607/index.m3u8
 延安延川,http://39.134.24.24/PLTV/88888888/224/3221232624/index.m3u8
-汉中综合,http://39.134.24.24/PLTV/88888888/224/3221225961/index.m3u8
+汉中综合频道,http://39.134.24.24/PLTV/88888888/224/3221225961/index.m3u8
 汉中留坝,http://39.134.24.24/PLTV/88888888/224/3221232093/index.m3u8
 汉中略阳,http://39.134.24.24/PLTV/88888888/224/3221232239/index.m3u8
 汉中宁强,http://39.134.24.24/PLTV/88888888/224/3221232326/index.m3u8
