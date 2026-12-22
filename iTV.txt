@@ -1759,7 +1759,7 @@ CETV4,webview://https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca9
 河北三佳购物,webview://https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=6
 
 
-美丽河北,#genre#,
+美丽河北,#genre#
 石家庄_北国商城,https://live.pull.hebtv.com/live/mzb597.m3u8
 石家庄_城市之心,https://live.pull.hebtv.com/live/mzb206.m3u8
 石家庄_滹沱河藁城段,https://live.pull.hebtv.com/live/mzb378.m3u8
